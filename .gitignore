@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw dataset (too large for GitHub; the notebook downloads it from Kaggle)
+data/heart_attack_raw.csv
